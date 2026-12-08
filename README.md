@@ -7,7 +7,7 @@
 
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5xam82OWZ6cGN3YnJ6c3k4bW50bW9mZnN1a3R1OWJ6eXhyN2J3eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/3o7aD2saalBwwftBIY/giphy.gif" width="180" alt="Animated Shark" />
 
-  <h3>🦈 Work Account</h3>
+  <h3>Work Account</h3>
 
   <p>
     <strong>This is work account and follow <a href="https://github.com/Dulith-Kavinda">Dulith-Kavinda</a> for more!</strong>
